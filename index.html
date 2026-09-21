@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>高博｜机器人作品集</title>
+  <title>机器人算法作品集</title>
   <style>
     * { box-sizing: border-box; }
     body { max-width: 1120px; margin: 0 auto; padding: 40px 24px 72px; color: #222; background: #fff; font: 16px/1.7 Arial, "Microsoft YaHei", sans-serif; }
@@ -14,29 +14,19 @@
     h4 { margin: 22px 0 10px; font-size: 17px; }
     p { margin: 8px 0; }
     .muted { color: #555; }
-    .profile { display: grid; grid-template-columns: 140px 1fr; gap: 8px 18px; margin-top: 22px; }
-    .profile dt { color: #555; }
-    .profile dd { margin: 0; }
     .work { margin-top: 18px; padding: 20px; border: 1px solid #bbb; }
     ul { margin: 10px 0 0; padding-left: 22px; }
     .video-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .video-card { border: 1px solid #bbb; padding: 10px; background: #fafafa; }
     .video-card p { min-height: 48px; margin: 0 0 8px; font-weight: 600; line-height: 1.45; }
     video { display: block; width: 100%; background: #111; aspect-ratio: 16 / 9; }
-    @media (max-width: 760px) { body { padding: 28px 16px 48px; } .video-grid { grid-template-columns: 1fr; } .profile { grid-template-columns: 100px 1fr; } }
+    @media (max-width: 760px) { body { padding: 28px 16px 48px; } .video-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <header>
-    <h1>高博</h1>
-    <p>机器人感知运动控制算法工程师 / 强化学习算法工程师</p>
-    <dl class="profile">
-      <dt>个人信息</dt><dd>男｜河南南阳｜硕士</dd>
-      <dt>联系电话</dt><dd>15565773651</dd>
-      <dt>邮箱</dt><dd>gaobo6542@163.com</dd>
-      <dt>求职方向</dt><dd>机器人感知运动控制算法工程师 / 强化学习算法工程师</dd>
-      <dt>核心技术栈</dt><dd>Python / C++；Isaac Lab + RSL-RL（PPO）；ROS 2 + MuJoCo / Gazebo；DDS / SDK</dd>
-    </dl>
+    <h1>机器人算法作品集</h1>
+    <p>四足机器人与人形机器人项目成果展示</p>
   </header>
 
   <section>
@@ -73,7 +63,7 @@
     </article>
 
     <article class="work">
-      <p class="muted">实习经历｜2026.05 - 2026.08｜昆仑之数科技有限公司</p>
+      <p class="muted">实习经历｜2026.05 - 2026.08</p>
       <h3>四足机器人多动作运动控制</h3>
       <p>负责动作阶段与目标轨迹开发、控制参数联调，以及跨仿真器与通信调试。</p>
       <ul>
@@ -93,6 +83,7 @@
         <div class="video-card"><p>多动作仿真</p><video controls preload="metadata"><source src="media/quad-internship/multi-action-sim.webm" type="video/webm"></video></div>
       </div>
     </article>
+
   </section>
 
   <section>
@@ -122,7 +113,7 @@
     </article>
 
     <article class="work">
-      <p class="muted">实习经历｜2026.05 - 2026.08｜昆仑之数科技有限公司</p>
+      <p class="muted">实习经历｜2026.05 - 2026.08</p>
       <h3>双足机器人强化学习行走训练</h3>
       <p>完成速度指令采样、观测 / 动作空间与奖励项配置，并联调动作尺度、PD 增益与奖励权重。</p>
       <h4>仿真视频</h4>
@@ -135,6 +126,7 @@
         <div class="video-card"><p>双足行走</p><video controls preload="metadata"><source src="media/humanoid-internship/biped-walk-real.mp4" type="video/mp4"></video></div>
       </div>
     </article>
+
   </section>
 </body>
 </html>
